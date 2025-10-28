@@ -1,0 +1,29 @@
+export interface TransporteResponse {
+    id_transporte: number;
+    numero_serie: string;
+    placas: string;
+    marca: string;
+    modelo: string;
+    año: number;
+    color: string;
+    tipo_combustible: string;
+    numero_puertas: number;
+    nombre_propietario: string;
+    curp_propietario: string;
+    rfc_propietario: string;
+    direccion_propietario: string;
+    correo_electronico: string;
+    telefono: string;
+    comprobante_domicilio: string;
+    seguro_vigente: string;
+    numero_motor: string;
+    uso_vehiculo: string;
+    fecha_registro: string;
+    oficial_responsable: string;
+    foto_frontal?: string;
+    foto_trasera?: string;
+    foto_lateral_izquierda?: string;
+    foto_lateral_derecha?: string;
+    foto_numero_motor?: string;
+    foto_interior?: string;
+}
